@@ -113,7 +113,6 @@ with np.errstate(divide="ignore", invalid="ignore"):
         for year, (green, nir) in green_nir_by_year.items()
     }
 
-
 def smooth_index(index, valid):
     values = np.zeros_like(index, dtype=np.float32)
     np.copyto(values, index, where=valid)
